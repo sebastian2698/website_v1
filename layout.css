@@ -1,0 +1,108 @@
+/*************************** Mobil *****************************/
+@media (max-width: 840px) {
+}
+
+header {
+  max-width: 1200px;
+  margin-inline: auto;
+}
+
+img {
+  width: 100%;
+  height: auto;
+}
+
+/********************************* mobil galleri ************************/
+.grid_1-1-1-1 {
+  display: grid;
+  grid-template-columns: 1fr 1fr;
+  gap: 10px;
+}
+.apple-84 {
+  grid-column: span 2;
+}
+.desktop-setup {
+  grid-column: span;
+}
+.intel-chip {
+  grid-column: span;
+}
+.code {
+  grid-column: span 2;
+}
+.macbook {
+  grid-column: span 2;
+}
+.keyboard {
+  grid-column: span 2;
+}
+
+/************** browser**************/
+@media (min-width: 840px) {
+  /************* forside********************/
+  .grid_2-1 {
+    display: grid;
+    grid-template-columns: 2fr 1fr;
+    gap: 20px;
+  }
+  .grid_1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr;
+    gap: 20px;
+  }
+  .order {
+    order: -1;
+  }
+
+  /************ Min computer ***********/
+  /*grid_1-1*/
+
+  /************operativsystem ************/
+  .grid_5-3 {
+    display: grid;
+    grid-template-columns: 5fr 3fr;
+    gap: 20px;
+  }
+  .grid_2-3 {
+    display: grid;
+    grid-template-columns: 2fr 3fr;
+    gap: 20px;
+  }
+  .grid_3-2 {
+    display: grid;
+    grid-template-columns: 3fr 2fr;
+    gap: 20px;
+  }
+
+  /***************** komponenter **************/
+  .grid_1-1-1 {
+    display: grid;
+    grid-template-columns: 1fr 1fr 1fr;
+    gap: 20px;
+  }
+  .flex_col {
+    display: flex;
+    flex-direction: column;
+  }
+  .flex_col :last-child {
+    margin-top: auto;
+  }
+
+  /**********galleri*****/
+  .grid_1-1-1-1 {
+    grid-template-columns: 1fr 1fr 1fr 1fr;
+  }
+  .grid_1-1-1-1 img {
+    object-fit: cover;
+    align-self: stretch;
+  }
+  .apple-84 {
+    grid-row: span 2;
+  }
+  .macbook {
+    grid-column: span 1;
+  }
+  .keyboard {
+    grid-column: span 3;
+  }
+}

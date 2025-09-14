@@ -1,0 +1,84 @@
+/*************** Reset *********************/
+* {
+  margin: 2px;
+  padding: 5px;
+  box-sizing: border-box;
+}
+
+img {
+  width: 100%;
+  height: auto;
+  display: block;
+  padding: 5px;
+  border: 10px solid black;
+}
+
+@font-face {
+  font-family: "action_manregular";
+  src: url("fonts/action_man-webfont.woff2") format("woff2"),
+    url("fonts/action_man-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+
+@font-face {
+  font-family: "volkhov_italic";
+  src: url("fonts/volkhov-italic-webfont.woff2") format("woff2"),
+    url("fonts/volkhov-bolditalic-webfont.woff") format("woff");
+  font-weight: normal;
+  font-style: normal;
+}
+h1 {
+  font-family: "action_manregular";
+  font-size: 50px;
+}
+p {
+  font-family: "volkhov_italic";
+  font-size: 30px;
+}
+dl {
+  font-family: "volkhov_italic";
+  font-size: 30px;
+}
+li {
+  font-family: "volkhov_italic";
+}
+body {
+  height: 100px;
+  margin: 0;
+  background: linear-gradient(to right, #0a487e, #5e86c2, #5e86c2, #0a487e);
+  border: 10px solid black;
+}
+footer {
+  font-family: "action_manregular";
+}
+h3 {
+  font-family: "action_manregular";
+}
+h2 {
+  font-family: "action_manregular";
+  font-size: 50px;
+}
+
+ul {
+  display: flex;
+}
+
+.cta {
+  display: ruby-base;
+  font-family: "volkhov_italic";
+  font-weight: lighter;
+  text-decoration: none;
+  font-size: 30px;
+  color: rgb(40, 10, 209);
+  padding-top: 50px;
+  padding-right: 30px;
+  padding-bottom: 50px;
+  padding-left: 80px;
+}
+.menu {
+  font-size: 30px;
+  list-style-type: none;
+  margin: 0;
+  padding: 0;
+}
